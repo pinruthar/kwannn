@@ -1,1 +1,1 @@
-const version = "2.1-betta";
+const version = "2.1-stable";
